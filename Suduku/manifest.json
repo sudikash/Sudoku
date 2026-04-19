@@ -1,0 +1,30 @@
+{
+  "id": "/index.html",
+  "name": "Sudoku App",
+  "short_name": "Sudoku",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00aeef",
+  "icons": [
+    {
+      "src": "sudoku.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "sudoku.png",
+      "sizes": "512x512",
+      "form_factor": "narrow",
+      "type": "image/png"
+    },
+    {
+      "src": "sudoku.png",
+      "sizes": "512x512",
+      "form_factor": "wide",
+      "type": "image/png"
+    }
+  ]
+}
